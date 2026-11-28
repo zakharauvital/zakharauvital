@@ -2,7 +2,7 @@
 
 Senior Backend Developer with 15+ years of experience in e-commerce, music tech and large distributed systems.
 
-I build production microservices in **PHP (Symfony)** and **Go** — currently the checkout domain of
+I build production microservices in **PHP (Symfony)** and, since 2025, **Go** — currently the checkout domain of
 [21vek.by](https://www.21vek.by), the largest online hypermarket in Belarus (90+ microservices,
 hundreds of thousands of orders a month). I contributed to more than 20 services; designed the
 delivery, parcels and auto parts services from scratch, and develop and maintain the cart,
@@ -11,7 +11,13 @@ in 2022–2023. Before that — a Big Data analytics platform for music distribu
 Cinq Music Group (ClickHouse).
 
 I own services end to end: domain model, API, Kafka integrations, Helm charts, pipelines,
-dashboards and alerts. Mutation testing with Infection at 90% MSI, enforced in CI.
+dashboards and alerts. A few results:
+
+- Took part in migrating the delivery service to FrankenPHP worker mode, cutting p95 latency by about 20%,
+  validated with k6 load tests
+- Introduced WireMock across the company, removing test and dev environment dependency on adjacent systems
+- Event-driven integrations over Kafka and RabbitMQ, including ERP (1C), with topic contracts in AsyncAPI
+- Mutation testing with Infection at 90% MSI, enforced in CI
 
 ### Stack
 
@@ -33,6 +39,9 @@ small experiments and benchmarks I run when a design decision needs numbers rath
 - [**go-sharded-ttl-cache**](https://github.com/zakharauvital/go-sharded-ttl-cache) —
   thread-safe sharded in-memory TTL cache in Go: RWMutex shards, maphash, background cleanup,
   deterministic tests on `testing/synctest`, benchmarks, CI with golangci-lint and the race detector
+- [**go-protobuf-example**](https://github.com/zakharauvital/go-protobuf-example) —
+  Protocol Buffers in Go: buf code generation, binary and JSON serialization, schema compatibility
+  checks and a byte-by-byte walkthrough of the wire format
 - [**redis-mget-get-pipeline-benchmark**](https://github.com/zakharauvital/redis-mget-get-pipeline-benchmark) —
   MGET vs sequential GET vs pipeline in Redis, measured from PHP
 - [**tarantool**](https://github.com/zakharauvital/tarantool) — hands-on research into Tarantool as an
