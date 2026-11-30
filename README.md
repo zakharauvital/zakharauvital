@@ -36,6 +36,9 @@ dashboards and alerts. A few results:
 Most of my production work lives in private corporate repositories. What is public here are
 small experiments and benchmarks I run when a design decision needs numbers rather than opinions:
 
+- [**php-rapira-example**](https://github.com/zakharauvital/php-rapira-example) —
+  the Rapira application server in Dispatcher mode on PHP 8.5 and Alpine: Rapira and the PHP
+  embed SAPI built from source for musl, k6 load and stress tests with CPU limits
 - [**go-sharded-ttl-cache**](https://github.com/zakharauvital/go-sharded-ttl-cache) —
   thread-safe sharded in-memory TTL cache in Go: RWMutex shards, maphash, background cleanup,
   deterministic tests on `testing/synctest`, benchmarks, CI with golangci-lint and the race detector
